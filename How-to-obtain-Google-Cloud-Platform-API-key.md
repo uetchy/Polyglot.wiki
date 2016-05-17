@@ -16,6 +16,10 @@ Sign-in to [Google Developer Console](https://console.developers.google.com/proj
 
 ![](http://randompaper.co.s3.amazonaws.com/Polyglot/gcp-instruction/howto8.png)
 
-Copy `API key` and use it for Polyglot!
+Copy `API key`
 
 ![](http://randompaper.co.s3.amazonaws.com/Polyglot/gcp-instruction/howto9.png)
+
+and put it on Polyglot Settings!
+
+![](http://randompaper.co.s3.amazonaws.com/Polyglot/gcp-instruction/howto8.png)
