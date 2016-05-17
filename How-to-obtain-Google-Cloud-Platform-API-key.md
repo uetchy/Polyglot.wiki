@@ -22,4 +22,4 @@ Copy `API key`
 
 and put it on Polyglot Settings!
 
-![](http://randompaper.co.s3.amazonaws.com/Polyglot/gcp-instruction/howto8.png)
+![](http://randompaper.co.s3.amazonaws.com/Polyglot/gcp-instruction/howto10.png)
